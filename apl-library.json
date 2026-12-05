@@ -1,0 +1,20 @@
+{
+  "name": "python_novaclient",
+  "package": "python-novaclient",
+  "version": "1.0.0",
+  "title": "مكتبة python_novaclient — مكتبة novaclient للغة APL للغة APL",
+  "description": "مكتبة novaclient للغة APL. كلمات عربية للغة APL تلف حزمة novaclient.",
+  "entry": "python_novaclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-novaclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_novaclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_novaclient"
+}
